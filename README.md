@@ -8,9 +8,9 @@ An entry for the [make.fun bounty "Your Fridge Light Saw Everything at 3 A.M."](
 
 ## The line
 
-> He opened me at 3 a.m., ate the cold lasagna with his hands, said 'no plate, no evidence,' and blamed the cat. I am the evidence. I glow.
+> He opened me at 3 a.m., ate the cold lasagna with his hands, said 'no plate, no evidence,' and blamed the cat at breakfast. I am the evidence.
 
-137 characters. Spoken by the fridge light: a concrete leftover (cold lasagna), a
+142 characters. Spoken by the fridge light: a concrete leftover (cold lasagna), a
 mumbled excuse ("no plate, no evidence"), a blame target for breakfast (the cat),
 and a last clause that turns the whole excuse — the light itself is the evidence.
 
@@ -23,7 +23,7 @@ The judge weighs five things, in order — the line answers each one:
 3. The excuse is one a real person mumbles mid-bite: "no plate, no evidence."
 4. The blame lands on a person — or in this case a pet: the cat, at breakfast.
 5. The final clause turns it: the excuse claims there is no evidence, and the
-   light itself is the evidence. It glows.
+   light itself is the evidence — the turn is the last thing the judge reads.
 
 ## Run
 
